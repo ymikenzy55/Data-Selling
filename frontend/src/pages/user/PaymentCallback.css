@@ -1,0 +1,164 @@
+.payment-callback {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.callback-container {
+  width: 100%;
+  max-width: 600px;
+}
+
+.callback-card {
+  background: var(--white);
+  border-radius: 1.5rem;
+  padding: 3rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.status-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.status-icon {
+  font-size: 5rem;
+}
+
+.status-icon.verifying {
+  color: var(--primary-blue);
+  animation: spin 1s linear infinite;
+}
+
+.status-icon.success {
+  color: var(--success);
+  animation: scaleIn 0.5s ease-out;
+}
+
+.status-icon.failed {
+  color: var(--error);
+  animation: scaleIn 0.5s ease-out;
+}
+
+@keyframes scaleIn {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.status-content h2 {
+  font-size: 2rem;
+  color: var(--gray-900);
+  margin: 0;
+}
+
+.status-content > p {
+  color: var(--gray-600);
+  font-size: 1.125rem;
+  margin: 0;
+}
+
+/* Receipt */
+.receipt {
+  width: 100%;
+  background: var(--gray-50);
+  border-radius: 1rem;
+  padding: 2rem;
+  margin: 1rem 0;
+  text-align: left;
+}
+
+.receipt h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: var(--gray-900);
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  color: var(--gray-700);
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.receipt-row:last-child {
+  border-bottom: none;
+}
+
+.receipt-row.total {
+  border-top: 2px solid var(--gray-300);
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  font-size: 1.25rem;
+  color: var(--gray-900);
+  font-weight: 700;
+}
+
+.success-message {
+  background: var(--light-blue);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+
+.success-message p {
+  margin: 0.5rem 0;
+  color: var(--primary-blue);
+  font-weight: 500;
+}
+
+.callback-card .btn {
+  margin-top: 1rem;
+  padding: 1rem 3rem;
+  font-size: 1.125rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .payment-callback {
+    padding: 1rem;
+  }
+
+  .callback-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .status-icon {
+    font-size: 4rem;
+  }
+
+  .status-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .receipt {
+    padding: 1.5rem;
+  }
+
+  .receipt-row {
+    font-size: 0.9375rem;
+  }
+
+  .success-message {
+    padding: 1rem;
+  }
+
+  .success-message p {
+    font-size: 0.9375rem;
+  }
+}

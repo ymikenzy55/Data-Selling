@@ -1,0 +1,360 @@
+.home-page {
+  min-height: 100vh;
+  background-color: var(--white);
+}
+
+/* Header */
+.header {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  padding: 1rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+  opacity: 0.8;
+}
+
+/* Hero Section */
+.hero {
+  padding: 3rem 0;
+  min-height: calc(100vh - 200px);
+}
+
+.hero-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  text-align: center;
+  color: var(--gray-600);
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.hero-subtitle .icon {
+  color: #E30613;
+  flex-shrink: 0;
+}
+
+/* Network Grid */
+.network-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto 2rem;
+}
+
+.network-card {
+  background: var(--white);
+  border-radius: 1rem;
+  padding: 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  min-height: 250px;
+  justify-content: center;
+}
+
+.network-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Airtime Card */
+.airtime-card {
+  border: 3px solid #E30613;
+}
+
+.airtime-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.logo-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.logo-circle.airtel {
+  background-color: #E30613;
+  color: var(--white);
+}
+
+.logo-circle.mtn {
+  background-color: #FFCC00;
+  color: #000;
+}
+
+.logo-circle.telecel {
+  background-color: #E30613;
+  color: var(--white);
+}
+
+/* MTN Card */
+.mtn-card {
+  background-color: #FFCC00;
+}
+
+.mtn-logo {
+  width: 180px;
+  height: 120px;
+  border: 8px solid #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFCC00;
+}
+
+.mtn-text {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #000;
+  letter-spacing: 2px;
+}
+
+/* AirtelTigo Card */
+.airteltigo-card {
+  background: linear-gradient(180deg, #1e3a8a 0%, #1e3a8a 60%, #E30613 60%, #E30613 100%);
+}
+
+.airteltigo-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.airteltigo-text {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.airteltigo-text::before {
+  content: '◐';
+  font-size: 2.5rem;
+}
+
+.airteltigo-tagline {
+  font-size: 1rem;
+  color: var(--white);
+  font-style: italic;
+}
+
+.network-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin: 0;
+}
+
+.airteltigo-card .network-name {
+  color: var(--white);
+}
+
+/* Info Cards */
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.info-card {
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blue-card {
+  background-color: var(--primary-blue);
+  color: var(--white);
+}
+
+.dark-card {
+  background-color: var(--gray-900);
+  color: var(--white);
+}
+
+.info-icon {
+  font-size: 2rem;
+}
+
+.info-text {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--gray-900);
+  color: var(--white);
+  padding: 3rem 0 1rem;
+  margin-top: 4rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 1rem;
+}
+
+.footer-section p {
+  margin: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--gray-700);
+  padding-top: 1rem;
+  text-align: center;
+}
+
+/* Responsive Design - Mobile First */
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .logo {
+    font-size: 1.25rem;
+  }
+
+  .nav {
+    gap: 1.5rem;
+  }
+
+  .hero {
+    padding: 2rem 0;
+  }
+
+  .hero-title {
+    font-size: 1.75rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.875rem;
+    padding: 0 1rem;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .network-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  .network-card {
+    padding: 1.5rem;
+    min-height: 200px;
+  }
+
+  .mtn-logo {
+    width: 140px;
+    height: 100px;
+    border-width: 6px;
+  }
+
+  .mtn-text {
+    font-size: 2.5rem;
+  }
+
+  .airteltigo-text {
+    font-size: 1.5rem;
+  }
+
+  .logo-circle {
+    width: 50px;
+    height: 50px;
+    font-size: 0.65rem;
+  }
+
+  .info-cards {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .network-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 600px;
+  }
+
+  .info-cards {
+    max-width: 600px;
+  }
+}

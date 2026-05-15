@@ -1,0 +1,150 @@
+.admin-settings {
+  max-width: 1000px;
+}
+
+.settings-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.settings-section {
+  background: var(--white);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.settings-section h3 {
+  font-size: 1.5rem;
+  color: var(--gray-900);
+  margin: 0 0 1.5rem 0;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--gray-200);
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: var(--gray-50);
+  border-radius: 0.5rem;
+}
+
+.info-row span {
+  color: var(--gray-600);
+  font-weight: 500;
+}
+
+.info-row strong {
+  color: var(--gray-900);
+}
+
+.role-badge {
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.375rem;
+  background-color: var(--primary-blue);
+  color: var(--white);
+  font-size: 0.875rem;
+  text-transform: capitalize;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.settings-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.settings-form label {
+  font-weight: 600;
+  color: var(--gray-700);
+}
+
+.input-hint {
+  color: var(--gray-500);
+  font-size: 0.875rem;
+}
+
+.info-section {
+  background: var(--light-blue);
+  border-left: 4px solid var(--primary-blue);
+}
+
+.instructions h4 {
+  color: var(--primary-blue);
+  margin: 1.5rem 0 0.75rem 0;
+  font-size: 1.125rem;
+}
+
+.instructions h4:first-child {
+  margin-top: 0;
+}
+
+.instructions p {
+  color: var(--gray-700);
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.instructions code {
+  background: var(--white);
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.875rem;
+  color: var(--primary-blue);
+}
+
+.instructions ul {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.instructions li {
+  color: var(--gray-700);
+  margin: 0.25rem 0;
+}
+
+.instructions a {
+  color: var(--primary-blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.instructions a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .settings-section {
+    padding: 1.5rem;
+  }
+
+  .settings-section h3 {
+    font-size: 1.25rem;
+  }
+
+  .info-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .instructions {
+    font-size: 0.9375rem;
+  }
+}

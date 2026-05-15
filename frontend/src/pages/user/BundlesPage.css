@@ -1,0 +1,306 @@
+.bundles-page {
+  min-height: 100vh;
+  background-color: var(--gray-50);
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  transition: opacity 0.3s ease;
+}
+
+.back-btn:hover {
+  opacity: 0.8;
+}
+
+.bundles-container {
+  padding: 2rem 0;
+}
+
+.bundles-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Network Display */
+.network-display {
+  border-radius: 1rem;
+  padding: 3rem 2rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  margin-bottom: 2rem;
+}
+
+.network-logo-large {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mtn-logo-large {
+  width: 220px;
+  height: 150px;
+  border: 10px solid #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFCC00;
+}
+
+.mtn-text-large {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #000;
+  letter-spacing: 3px;
+}
+
+.network-text-large {
+  font-size: 4rem;
+  font-weight: 900;
+}
+
+.airteltigo-logo-large {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.airteltigo-text-large {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.airteltigo-tagline-large {
+  font-size: 1.5rem;
+  color: var(--white);
+  font-style: italic;
+}
+
+.search-icon {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 1.25rem;
+}
+
+/* Bundles Section */
+.bundles-section {
+  background: var(--white);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.price-range {
+  color: var(--gray-600);
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+}
+
+.data-size-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.bundles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.bundle-btn {
+  padding: 0.875rem;
+  border: 2px solid var(--gray-300);
+  border-radius: 0.5rem;
+  background: var(--white);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bundle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.bundle-btn.selected {
+  border-width: 3px;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Purchase Section */
+.purchase-section {
+  background: var(--white);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 2rem;
+}
+
+.purchase-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: var(--gray-700);
+  font-size: 0.9375rem;
+}
+
+.input-hint {
+  color: var(--gray-500);
+  font-size: 0.8125rem;
+}
+
+/* Order Summary */
+.order-summary {
+  background: var(--gray-50);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-top: 1rem;
+}
+
+.order-summary h3 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: var(--gray-900);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  color: var(--gray-700);
+}
+
+.summary-row.total {
+  border-top: 2px solid var(--gray-300);
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  font-size: 1.125rem;
+  color: var(--gray-900);
+}
+
+.buy-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+/* Responsive Design - Mobile First */
+@media (max-width: 768px) {
+  .bundles-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .network-display {
+    padding: 2rem 1rem;
+    min-height: 200px;
+  }
+
+  .mtn-logo-large {
+    width: 160px;
+    height: 110px;
+    border-width: 7px;
+  }
+
+  .mtn-text-large {
+    font-size: 3rem;
+  }
+
+  .network-text-large {
+    font-size: 3rem;
+  }
+
+  .airteltigo-text-large {
+    font-size: 2rem;
+  }
+
+  .airteltigo-tagline-large {
+    font-size: 1.125rem;
+  }
+
+  .bundles-section {
+    padding: 1.5rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .bundles-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+  }
+
+  .bundle-btn {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.875rem;
+  }
+
+  .purchase-section {
+    position: static;
+    padding: 1.5rem;
+  }
+
+  .order-summary {
+    padding: 1rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .bundles-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .purchase-section {
+    position: static;
+  }
+}
